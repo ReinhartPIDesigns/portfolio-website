@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reinhart Putra Iskandar | Multidisciplinary designer, Sydney</title>
+<meta name="description" content="Portfolio of Reinhart Putra Iskandar, an Indonesian multidisciplinary designer based in Sydney: branding, packaging, posters, ad campaigns, photography and video.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reinhart Putra Iskandar: more than a graphic designer">
+<meta property="og:description" content="Branding, packaging, posters, ad campaigns, photography and video.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="assets/img/logo-black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="data/works.json" as="fetch" crossorigin>
+<script type="module" src="js/main.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header wrap">
+  <button class="dots" id="menu-open" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <a href="#top" aria-label="Reinhart Putra Iskandar, home"><img class="logo" src="assets/img/logo-black.png" alt="" width="277" height="300"></a>
+</header>
+
+<main>
+  <h1 class="hero">
+    <picture>
+      <!-- Once assets/img/hero-banner-mobile.webp exists, uncomment this line:
+      <source media="(max-width: 760px)" srcset="assets/img/hero-banner-mobile.webp"> -->
+      <img src="assets/img/hero-banner.webp" alt="More than a graphic designer: Reinhart Putra Iskandar" width="1920" height="1080" fetchpriority="high">
+    </picture>
+  </h1>
+
+  <section id="about" class="about wrap" aria-labelledby="about-title">
+    <div class="about-text">
+      <h2 id="about-title" class="cond">
+        <span class="label">Hello, my name is</span>
+        <span class="name">Reinhart<br>Putra<br>Iskandar</span>
+      </h2>
+      <p class="body-text">I’m a 24-year-old Indonesian multidisciplinary designer based in Sydney, studying Design and Media (PR &amp; Advertising) at UNSW. I like to think of myself as a jack of all trades, from graphic design and advertising to producing music in my spare time. I previously worked as a Creative Intern at Blak Labs, an advertising agency in Singapore, on projects for brands such as Pizza Hut, UOB and Disney.</p>
+      <div class="buttons">
+        <a class="button button-solid" href="assets/cv/Reinhart-Putra-Iskandar-CV.pdf" download>Download CV (PDF)</a>
+        <a class="button" href="https://www.behance.net/reinpidesigns" target="_blank" rel="noopener">Behance ↗</a>
+      </div>
+    </div>
+    <img class="portrait" src="assets/img/portrait.webp" alt="Portrait of Reinhart Putra Iskandar" width="700" height="700" loading="lazy" decoding="async">
+  </section>
+
+  <section id="work" class="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 id="work-title" class="featured"><span class="cond">Featured</span> <span class="black">Works</span></h2>
+      <div class="tiles" id="tiles"></div>
+    </div>
+
+    <div id="works-grid">
+      <div class="wrap">
+        <p class="giant black" id="giant" aria-hidden="true"><span>Works</span></p>
+        <div class="grid-bar">
+          <p id="count" role="status"></p>
+          <div class="filters" id="filters" role="group" aria-label="Filter work"></div>
+        </div>
+        <h3 class="sr-only">All works</h3>
+        <div class="grid" id="grid"></div>
+        <noscript><p>The works need JavaScript to load. You can also see them on <a class="inline-link" href="https://www.behance.net/reinpidesigns">Behance</a>.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+    <div class="contact-text">
+      <h2 id="contact-title" class="cond label">Contact me</h2>
+      <p class="body-text">Let’s shape the world together. Send me an email, or see more of my work on Behance and LinkedIn.</p>
+      <ul class="links">
+        <li><a href="mailto:reinpidesigns@gmail.com"><span>Email</span><span>reinpidesigns@gmail.com</span></a></li>
+        <li><a href="tel:+61426701151"><span>Phone</span><span>+61 426 701 151</span></a></li>
+        <li><a href="https://www.behance.net/reinpidesigns" target="_blank" rel="noopener"><span>Behance</span><span>behance.net/reinpidesigns ↗</span></a></li>
+        <li><a href="https://www.linkedin.com/in/reinpidesigns" target="_blank" rel="noopener"><span>LinkedIn</span><span>linkedin.com/in/reinpidesigns ↗</span></a></li>
+      </ul>
+    </div>
+    <svg class="contact-shape" viewBox="0 0 400 240" aria-hidden="true">
+      <path d="M200 0V240H0Z M200 100a100 100 0 0 1 200 0Z M200 220a100 100 0 0 1 200 0V240H200Z"/>
+    </svg>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <span>© 2026 Reinhart Putra Iskandar</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<dialog id="menu" class="menu" aria-label="Menu">
+  <div class="menu-panel">
+    <div class="menu-top">
+      <img class="logo" src="assets/img/logo-white.png" alt="" width="277" height="300" loading="lazy">
+      <button class="dots" type="button" data-close aria-label="Close menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav aria-label="Site">
+      <ul class="menu-links">
+        <li><a class="cond" href="#top">Home</a></li>
+        <li><a class="cond" href="#about">About</a></li>
+        <li><a class="cond" href="#work" data-filter="all">Works</a>
+          <ul class="menu-sub" id="menu-sub"></ul>
+        </li>
+        <li><a class="cond" href="#contact">Contacts</a></li>
+      </ul>
+    </nav>
+    <div class="menu-foot">
+      <a href="mailto:reinpidesigns@gmail.com">reinpidesigns@gmail.com</a>
+      <a href="tel:+61426701151">+61 426 701 151</a>
+      <div>
+        <a href="https://www.behance.net/reinpidesigns" target="_blank" rel="noopener">Behance ↗</a>
+        <a href="https://www.linkedin.com/in/reinpidesigns" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="lightbox" class="lightbox" aria-labelledby="lb-title">
+  <div class="lb-bar">
+    <span id="lb-code"></span>
+    <span id="lb-counter" class="muted" role="status"></span>
+    <button class="lb-close" type="button" data-close aria-label="Close"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
+  </div>
+  <div class="lb-scroll" id="lb-scroll">
+    <div class="lb-body">
+      <div class="lb-stage" id="lb-stage"></div>
+      <div class="lb-details">
+        <p class="cond lb-kicker" id="lb-kicker"></p>
+        <h2 class="black" id="lb-title"></h2>
+        <p class="body-text" id="lb-brief"></p>
+        <dl>
+          <dt>Piece</dt><dd id="lb-piece"></dd>
+          <dt>Category</dt><dd id="lb-category"></dd>
+          <dt>Brief</dt><dd id="lb-context"></dd>
+        </dl>
+        <div id="lb-palette-block">
+          <h3 class="lb-palette-title">Palette</h3>
+          <ul class="palette" id="lb-palette"></ul>
+        </div>
+        <a class="lb-reel" id="lb-reel" target="_blank" rel="noopener" hidden>Watch the reel with sound ↗</a>
+        <div class="lb-nav">
+          <button type="button" id="lb-prev">← Prev</button>
+          <button type="button" id="lb-next">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
