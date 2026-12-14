@@ -1,0 +1,358 @@
+{
+  "categories": [
+    {
+      "id": "graphic-design",
+      "label": "Graphic designs / Branding",
+      "tileLabel": "Graphic\ndesigns/\nBranding",
+      "filterLabel": "Graphic design",
+      "tileImage": "assets/img/works/grief-denial.webp"
+    },
+    {
+      "id": "ad-campaign",
+      "label": "Ad campaign",
+      "tileLabel": "Ad\ncampaign",
+      "tilePosition": "38% 50%",
+      "tileImage": "assets/img/works/fitlingo-main.webp"
+    },
+    {
+      "id": "photo-video",
+      "label": "Photography / Video editing",
+      "tileLabel": "Photography/\nVideo editing",
+      "tilePosition": "60% 50%",
+      "filterLabel": "Photography",
+      "tileImage": "assets/img/works/scene-cliff.webp"
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "comingSoon": true
+    }
+  ],
+  "works": [
+    {
+      "id": "disponster-key",
+      "code": "RI 01.01 GD",
+      "piece": "Character key visual",
+      "project": "Disponster",
+      "projectNo": "01",
+      "discipline": "Packaging design",
+      "category": "graphic-design",
+      "context": "Self-initiated product concept",
+      "brief": "Monster-inspired tape and bin-bag dispensers with eco-friendly packaging, turning boring household chores into small moments of joy.",
+      "image": {
+        "src": "assets/img/works/disponster-key.webp",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#ED4227",
+        "#F7EFB6"
+      ]
+    },
+    {
+      "id": "disponster-pack",
+      "code": "RI 01.02 GD",
+      "piece": "Packaging mockups",
+      "project": "Disponster",
+      "projectNo": "01",
+      "discipline": "Packaging design",
+      "category": "graphic-design",
+      "context": "Self-initiated product concept",
+      "brief": "Monster-inspired tape and bin-bag dispensers with eco-friendly packaging, turning boring household chores into small moments of joy.",
+      "image": {
+        "src": "assets/img/works/disponster-pack.webp",
+        "position": "70% 50%",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#514949",
+        "#AA302C",
+        "#907061"
+      ]
+    },
+    {
+      "id": "joy-key",
+      "code": "RI 02.01 GD",
+      "piece": "Brand key visual",
+      "project": "JOY",
+      "projectNo": "02",
+      "discipline": "Branding & packaging",
+      "category": "graphic-design",
+      "context": "Self-initiated brand concept",
+      "brief": "Branding and packaging for freshly squeezed orange juice, using vibrant colour and cheerful illustration to bring a little happiness to daily routines.",
+      "image": {
+        "src": "assets/img/works/joy-key.webp",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#E67129",
+        "#FDDCB4",
+        "#EEA965"
+      ]
+    },
+    {
+      "id": "joy-pack",
+      "code": "RI 02.02 GD",
+      "piece": "Packaging & merch",
+      "project": "JOY",
+      "projectNo": "02",
+      "discipline": "Branding & packaging",
+      "category": "graphic-design",
+      "context": "Self-initiated brand concept",
+      "brief": "Branding and packaging for freshly squeezed orange juice, using vibrant colour and cheerful illustration to bring a little happiness to daily routines.",
+      "image": {
+        "src": "assets/img/works/joy-pack.webp",
+        "position": "25% 50%",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#DD6025",
+        "#FCDDA6",
+        "#F6A25C"
+      ]
+    },
+    {
+      "id": "fitlingo-main",
+      "code": "RI 03.01 AD",
+      "piece": "Main concept board",
+      "project": "FITLINGO: Work Your Lingo",
+      "projectNo": "03",
+      "discipline": "Integrated ad campaign",
+      "category": "ad-campaign",
+      "context": "D&AD New Blood 2022 (Duolingo brief)",
+      "brief": "Duolingo becomes a personal fitness coach: humorous ads, workout videos, fitness plans and social content that make language learning part of a daily routine.",
+      "image": {
+        "src": "assets/img/works/fitlingo-main.webp",
+        "position": "42% 50%",
+        "width": 1400,
+        "height": 776
+      },
+      "palette": [
+        "#3C4146",
+        "#162024",
+        "#77AA79"
+      ]
+    },
+    {
+      "id": "fitlingo-boards",
+      "code": "RI 03.02 AD",
+      "piece": "Campaign concept boards",
+      "project": "FITLINGO: Work Your Lingo",
+      "projectNo": "03",
+      "discipline": "Integrated ad campaign",
+      "category": "ad-campaign",
+      "context": "D&AD New Blood 2022 (Duolingo brief)",
+      "brief": "Duolingo becomes a personal fitness coach: humorous ads, workout videos, fitness plans and social content that make language learning part of a daily routine.",
+      "image": {
+        "src": "assets/img/works/fitlingo-boards.webp",
+        "position": "20% 50%",
+        "width": 1400,
+        "height": 776
+      },
+      "palette": [
+        "#3C3C41",
+        "#010510",
+        "#AEBDB0"
+      ]
+    },
+    {
+      "id": "grief-denial",
+      "code": "RI 04.01 GD",
+      "piece": "Denial",
+      "project": "5 Stages of Grief",
+      "projectNo": "04",
+      "discipline": "Poster series",
+      "category": "graphic-design",
+      "context": "Poster design project",
+      "brief": "Five posters, one for each stage of grief, using bold type, contrasting colour, photography and torn-paper textures to express each emotion.",
+      "image": {
+        "src": "assets/img/works/grief-denial.webp",
+        "width": 760,
+        "height": 1075
+      },
+      "palette": [
+        "#D9D1D2",
+        "#BCAE99",
+        "#6A6464"
+      ]
+    },
+    {
+      "id": "grief-anger",
+      "code": "RI 04.02 GD",
+      "piece": "Anger",
+      "project": "5 Stages of Grief",
+      "projectNo": "04",
+      "discipline": "Poster series",
+      "category": "graphic-design",
+      "context": "Poster design project",
+      "brief": "Five posters, one for each stage of grief, using bold type, contrasting colour, photography and torn-paper textures to express each emotion.",
+      "image": {
+        "src": "assets/img/works/grief-anger.webp",
+        "position": "50% 30%",
+        "width": 761,
+        "height": 1075
+      },
+      "palette": [
+        "#2F0304",
+        "#553A3B",
+        "#760305"
+      ]
+    },
+    {
+      "id": "grief-bargaining",
+      "code": "RI 04.03 GD",
+      "piece": "Bargaining",
+      "project": "5 Stages of Grief",
+      "projectNo": "04",
+      "discipline": "Poster series",
+      "category": "graphic-design",
+      "context": "Poster design project",
+      "brief": "Five posters, one for each stage of grief, using bold type, contrasting colour, photography and torn-paper textures to express each emotion.",
+      "image": {
+        "src": "assets/img/works/grief-bargaining.webp",
+        "width": 760,
+        "height": 1075
+      },
+      "palette": [
+        "#1DB870",
+        "#A9A9A9",
+        "#0B0D0C"
+      ]
+    },
+    {
+      "id": "grief-depression",
+      "code": "RI 04.04 GD",
+      "piece": "Depression",
+      "project": "5 Stages of Grief",
+      "projectNo": "04",
+      "discipline": "Poster series",
+      "category": "graphic-design",
+      "context": "Poster design project",
+      "brief": "Five posters, one for each stage of grief, using bold type, contrasting colour, photography and torn-paper textures to express each emotion.",
+      "image": {
+        "src": "assets/img/works/grief-depression.webp",
+        "width": 761,
+        "height": 1075
+      },
+      "palette": [
+        "#252525",
+        "#F5F5F6",
+        "#5F6060"
+      ]
+    },
+    {
+      "id": "grief-acceptance",
+      "code": "RI 04.05 GD",
+      "piece": "Acceptance",
+      "project": "5 Stages of Grief",
+      "projectNo": "04",
+      "discipline": "Poster series",
+      "category": "graphic-design",
+      "context": "Poster design project",
+      "brief": "Five posters, one for each stage of grief, using bold type, contrasting colour, photography and torn-paper textures to express each emotion.",
+      "image": {
+        "src": "assets/img/works/grief-acceptance.webp",
+        "width": 760,
+        "height": 1075
+      },
+      "palette": [
+        "#D0D9DF",
+        "#FCFDFD",
+        "#2A1E18"
+      ]
+    },
+    {
+      "id": "scene-bench",
+      "code": "RI 05.01 PH",
+      "piece": "Scene 01 — The bench",
+      "project": "Scenes from a Movie",
+      "projectNo": "05",
+      "discipline": "Digital content creation",
+      "category": "photo-video",
+      "context": "Personal project",
+      "brief": "Photographs styled as film stills, with subtitles and matching sound effects so each image feels like a scene from a movie.",
+      "image": {
+        "src": "assets/img/works/scene-bench.webp",
+        "position": "50% 60%",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#35312C",
+        "#605548",
+        "#9DA297"
+      ],
+      "video": "https://www.instagram.com/reel/DX_lwwEOxep/"
+    },
+    {
+      "id": "scene-cliff",
+      "code": "RI 05.02 PH",
+      "piece": "Scene 02 — The view",
+      "project": "Scenes from a Movie",
+      "projectNo": "05",
+      "discipline": "Digital content creation",
+      "category": "photo-video",
+      "context": "Personal project",
+      "brief": "Photographs styled as film stills, with subtitles and matching sound effects so each image feels like a scene from a movie.",
+      "image": {
+        "src": "assets/img/works/scene-cliff.webp",
+        "position": "60% 50%",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#1D1B12",
+        "#6C6B64",
+        "#A49B83"
+      ],
+      "video": "https://www.instagram.com/reel/DX_lwwEOxep/"
+    },
+    {
+      "id": "scene-walk",
+      "code": "RI 05.03 PH",
+      "piece": "Scene 03 — The walk",
+      "project": "Scenes from a Movie",
+      "projectNo": "05",
+      "discipline": "Digital content creation",
+      "category": "photo-video",
+      "context": "Personal project",
+      "brief": "Photographs styled as film stills, with subtitles and matching sound effects so each image feels like a scene from a movie.",
+      "image": {
+        "src": "assets/img/works/scene-walk.webp",
+        "position": "55% 50%",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#484B55",
+        "#DDC592",
+        "#FEFAEC"
+      ],
+      "video": "https://www.instagram.com/reel/DX_lwwEOxep/"
+    },
+    {
+      "id": "scene-gull",
+      "code": "RI 05.04 PH",
+      "piece": "Scene 04 — The seagull",
+      "project": "Scenes from a Movie",
+      "projectNo": "05",
+      "discipline": "Digital content creation",
+      "category": "photo-video",
+      "context": "Personal project",
+      "brief": "Photographs styled as film stills, with subtitles and matching sound effects so each image feels like a scene from a movie.",
+      "image": {
+        "src": "assets/img/works/scene-gull.webp",
+        "width": 1400,
+        "height": 989
+      },
+      "palette": [
+        "#8D816F",
+        "#58554E"
+      ],
+      "video": "https://www.instagram.com/reel/DX_lwwEOxep/"
+    }
+  ]
+}
